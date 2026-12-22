@@ -154,7 +154,8 @@ window.CW_I18N = {
     "Share data": "Partager les données",
     "Text file (.txt)": "Fichier texte (.txt)",
     "CSV file (.csv)": "Fichier CSV (.csv)",
-    "Cancel": "Annuler"
+    "Cancel": "Annuler",
+    "Watch the video": "Regarder la vidéo"
   },
   es: {
     "Features": "Características",
@@ -310,7 +311,8 @@ window.CW_I18N = {
     "Share data": "Compartir datos",
     "Text file (.txt)": "Archivo de texto (.txt)",
     "CSV file (.csv)": "Archivo CSV (.csv)",
-    "Cancel": "Cancelar"
+    "Cancel": "Cancelar",
+    "Watch the video": "Ver el vídeo"
   },
   ro: {
     "Features": "Funcționalități",
@@ -466,6 +468,7 @@ window.CW_I18N = {
     "Share data": "Partajează datele",
     "Text file (.txt)": "Fișier text (.txt)",
     "CSV file (.csv)": "Fișier CSV (.csv)",
-    "Cancel": "Anulează"
+    "Cancel": "Anulează",
+    "Watch the video": "Urmărește videoclipul"
   }
 };
